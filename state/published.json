@@ -148,6 +148,15 @@
       "image": "assets/images/Gemini_Generated_Image_u8bqamu8bqamu8bq.jpg",
       "image_status": "moved",
       "processed_image": "assets/images/Processed/Gemini_Generated_Image_u8bqamu8bqamu8bq.jpg"
+    },
+    {
+      "post_id": "wanderbyte-misty-winter-mountain-001",
+      "media_id": "17991747051117193",
+      "slot": "08:00",
+      "published_at_ist": "2026-11-15T15:11:54+05:30",
+      "image": "assets/images/Gemini_Generated_Image_ub59khub59khub59.jpg",
+      "image_status": "moved",
+      "processed_image": "assets/images/Processed/Gemini_Generated_Image_ub59khub59khub59.jpg"
     }
   ]
 }
