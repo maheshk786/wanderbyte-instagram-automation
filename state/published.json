@@ -157,6 +157,15 @@
       "image": "assets/images/Gemini_Generated_Image_ub59khub59khub59.jpg",
       "image_status": "moved",
       "processed_image": "assets/images/Processed/Gemini_Generated_Image_ub59khub59khub59.jpg"
+    },
+    {
+      "post_id": "wanderbyte-icy-river-snow-001",
+      "media_id": "18213848335373497",
+      "slot": "19:00",
+      "published_at_ist": "2026-12-03T21:32:42+05:30",
+      "image": "assets/images/Snowy Himalayan Valley and Icy River.jpg",
+      "image_status": "moved",
+      "processed_image": "assets/images/Processed/Snowy Himalayan Valley and Icy River.jpg"
     }
   ]
 }
