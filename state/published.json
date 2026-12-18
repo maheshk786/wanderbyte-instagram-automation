@@ -166,6 +166,15 @@
       "image": "assets/images/Snowy Himalayan Valley and Icy River.jpg",
       "image_status": "moved",
       "processed_image": "assets/images/Processed/Snowy Himalayan Valley and Icy River.jpg"
+    },
+    {
+      "post_id": "wanderbyte-alpenglow-peaks-001",
+      "media_id": "18118742084237311",
+      "slot": "19:00",
+      "published_at_ist": "2026-12-18T23:49:53+05:30",
+      "image": "assets/images/Gemini_Generated_Image_cgx5gocgx5gocgx5.jpg",
+      "image_status": "moved",
+      "processed_image": "assets/images/Processed/Gemini_Generated_Image_cgx5gocgx5gocgx5.jpg"
     }
   ]
 }
